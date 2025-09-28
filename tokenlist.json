@@ -1,0 +1,20 @@
+{
+  "name": "Solora Token List",
+  "timestamp": "2025-09-28T00:00:00+00:00",
+  "version": {
+    "major": 1,
+    "minor": 0,
+    "patch": 0
+  },
+  "tokens": [
+    {
+      "chainId": 1,
+      "address": "0x3E12E61F7601FD3c9AaA5F74E92959b5B8A3028d",
+      "name": "Solora",
+      "symbol": "SLR",
+      "decimals": 18,
+      "logoURI": "https://i.imgur.com/EPkA5Ua.jpeg"
+    }
+  ],
+  "keywords": ["solora", "token", "erc20", "slr"]
+}
